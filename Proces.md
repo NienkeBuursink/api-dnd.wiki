@@ -10,4 +10,5 @@ Het leek me ook leuk om een combat scene te maken. Dat je tegen een monster moet
 
 Nog een idee is dat ik iets doe met de geolocation van de gebruiker, en dat je een race kan doen met de karakters van Lord of the rings. In D&D heb je namelijk per ras verschillende movement speed. Rafi kwam met het idee dat ik iets van een gyroscope kan toevoegen, dan is het wel alleen voor telefoon, maar ik denk toch dat iemand niet snel rent met een laptop. 
 
-Ik heb dit laatste idee een beetje kunnen uitwerken, maar nu kom ik er achter dat de D&D API geen movement speed heeft. Ik moet dus nog wat anders bedenken.
+
+De check-out had ik met Julius. Ik heb vandaag veel onderzoek gedaan naar de content API's. Ik wil komende week dat de movement speed per ras verandert. En ik wil ook een beetje de geolocation API onderzoeken, om te kijken hoe specifiek de locatie gaat, en of deze kan updaten als de locatie verandert.
