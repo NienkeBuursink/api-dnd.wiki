@@ -6,4 +6,8 @@ Ik wil in ieder geval de D&D API gebruiken. En dan lijkt het me ook leuk om een 
  
 Een tweede keuze was dat ik een kleine vlog van de karakters van Lord of the Rings maak, waar je op een kaartje van middle earth hun route kan volgen. 
 
+Het leek me ook leuk om een combat scene te maken. Dat je tegen een monster moet vechten die je zelf kan uitkiezen.
+
 Nog een idee is dat ik iets doe met de geolocation van de gebruiker, en dat je een race kan doen met de karakters van Lord of the rings. In D&D heb je namelijk per ras verschillende movement speed. Rafi kwam met het idee dat ik iets van een gyroscope kan toevoegen, dan is het wel alleen voor telefoon, maar ik denk toch dat iemand niet snel rent met een laptop. 
+
+Ik heb dit laatste idee een beetje kunnen uitwerken, maar nu kom ik er achter dat de D&D API geen movement speed heeft. Ik moet dus nog wat anders bedenken.
