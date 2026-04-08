@@ -22,3 +22,12 @@ Tijdens de bespreking heb ik wat aanraders gekregen van Jad. Ik ga de volgende d
 * Customizable Selects: https://css-tricks.com/abusing-customizable-selects/
 
 Ik ga nu waarschijnlijk zelf een lijstje maken met de meest bekende karakters, zodat je niet door een hele lijst heen hoeft te scrollen. Ook heb ik nu een extra ideetje, want Eva die zei dat het misschien saai was, omdat je nooit van bepaalde karakters kan winnen in een race. Dus als ik tijd over heb, wil ik misschien tijdens het rennen een interface maken dat je spells kan doen richting het karakter tegen wie je rent.
+
+
+# 08-04-26
+We begonnen vandaag met een cursus over components in Astro. Ik vond het erg interessant en zag er echt het nut van in. Ik wil dit ook nog toe gaan passen in mijn eigen site. Misschien per karakter optie?
+
+Na de cursus heb ik een lijstje gemaakt met de meest bekende karakters van Lord of the Rings. De API heeft alleen geen foto's die ik erbij toe kon voegen voor het visueel maken van de karakters. Ik heb dit eerst geprobeerd op te lossen met de Wikipedia content API, maar maar twee van de karakters gaven hiermee foto's, en het waren ook hele gekke fotos met een lage beeldkwaliteit. Daarom heb ik er toch voor gekozen om zelf afbeeldingen toe te voegen.
+<img width="614" height="401" alt="wikipedia-api" src="https://github.com/user-attachments/assets/4ed55163-108f-4af6-9a26-31e8469becbf" /> <br>
+
+Ik heb vandaag ook veel gedaan aan de styling van de website. Dit vond ik zelf erg belangrijk, omdat ik anders snel het overzicht kwijtraakte. Ik heb nog wat problemen met responsiveness en de hoogte van de body, maar dat ga ik morgen proberen op te lossen. Ook wil ik kijken of ik de movement speed kan toevoegen via de DnD API.
