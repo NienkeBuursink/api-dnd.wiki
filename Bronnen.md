@@ -1,6 +1,9 @@
 API Portal/Deprecation - Wikitech. (n.d.). https://wikitech.wikimedia.org/wiki/API_Portal/Deprecation#Core_API
 
 
+border-image - CSS | MDN. (2025, December 5). https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-image
+
+
 Home | D&D 5e SRD API. (n.d.). https://5e-bits.github.io/docs/
 
 
