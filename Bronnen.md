@@ -4,6 +4,9 @@ API Portal/Deprecation - Wikitech. (n.d.). https://wikitech.wikimedia.org/wiki/A
 border-image - CSS | MDN. (2025, December 5). https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-image
 
 
+Fonts. (2022, September 28). Ringbearer Font · 1001 fonts. 1001 Fonts. https://www.1001fonts.com/ringbearer-font.html
+
+
 Home | D&D 5e SRD API. (n.d.). https://5e-bits.github.io/docs/
 
 
