@@ -31,3 +31,7 @@ Na de cursus heb ik een lijstje gemaakt met de meest bekende karakters van Lord 
 <img width="614" height="401" alt="wikipedia-api" src="https://github.com/user-attachments/assets/4ed55163-108f-4af6-9a26-31e8469becbf" /> <br>
 
 Ik heb vandaag ook veel gedaan aan de styling van de website. Dit vond ik zelf erg belangrijk, omdat ik anders snel het overzicht kwijtraakte. Ik heb nog wat problemen met responsiveness en de hoogte van de body, maar dat ga ik morgen proberen op te lossen. Ook wil ik kijken of ik de movement speed kan toevoegen via de DnD API. Maja kwam nog met het idee om ook monsters toe te voegen. Je hebt namelijk in de DnD API daar ook een tabje over. Deze hebben ook weer movement speed, dus dan zou ik de draak Smaug ook bijvoorbeeld kunnen toevoegen. Ik had de checkout met Mila.
+
+
+# 09-04-26
+Ik heb vandaag geprobeerd de movement speed toe te voegen aan de karakters. Het is me een beetje gelukt, maar ik heb erg veel last van de hoeveelheid fetches die ik mag doen per 10 minuten van de LOTR API. Ik heb dit eerst proberen op te lossen met een button die handmatig de content fetched, maar dit werkte niet in combinatie met de server side javascript.. Ook hebben de monsters van de DnD API nog geen movement speed, wat ik ook probeerde te doen. Het was niet een hele productieve dag vandaag helaas. Ik had de checkout met
