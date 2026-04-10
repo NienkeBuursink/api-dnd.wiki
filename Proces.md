@@ -35,3 +35,7 @@ Ik heb vandaag ook veel gedaan aan de styling van de website. Dit vond ik zelf e
 
 # 09-04-26
 Ik heb vandaag geprobeerd de movement speed toe te voegen aan de karakters. Het is me een beetje gelukt, maar ik heb erg veel last van de hoeveelheid fetches die ik mag doen per 10 minuten van de LOTR API. Ik heb dit eerst proberen op te lossen met een button die handmatig de content fetched, maar dit werkte niet in combinatie met de server side javascript.. Uiteindelijk is het samen met Jad gelukt om in het astro.config.mjs bestand iets toe te voegen. Ook hebben de monsters van de DnD API nog geen movement speed, wat ik ook probeerde te doen. Het was niet een hele productieve dag vandaag helaas. Ik had de checkout met Jacco.
+
+
+# Weeksamenvatting
+Ik heb vanochtend nog even de snelheid gefixt. Nu staat er bij elk karakter een snelheid in Km/H. Tijdens de bespreking heeft Jad laten zien hoe de Geolocation web API werkt. Het zag er redelijk simpel uit, dus ik denk dat ik daar volgende week niet veel problemen mee zal krijgen. Ook wil ik kijken of ik toch nog de characters in een select tag kan doen en die customizen, en met components werken zoals de  maar eerst wil ik de web APIs werkend maken.
