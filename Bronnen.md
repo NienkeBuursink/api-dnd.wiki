@@ -16,6 +16,9 @@ Hobbiton Font | Dafont.com. (n.d.). https://www.dafont.com/hobbiton.font?text=El
 Home | D&D 5e SRD API. (n.d.). https://5e-bits.github.io/docs/
 
 
+Routing. (n.d.). Docs. https://docs.astro.build/en/guides/routing/
+
+
 The Lord of the Rings API - The one API. (n.d.). https://the-one-api.dev/
 
 
