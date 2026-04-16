@@ -10,6 +10,9 @@ border-image - CSS | MDN. (2025, December 5). https://developer.mozilla.org/en-U
 Fonts. (2022, September 28). Ringbearer Font · 1001 fonts. 1001 Fonts. https://www.1001fonts.com/ringbearer-font.html
 
 
+Geolocation API - Web APIs | MDN. (2026, March 10). https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
+
+
 Hobbiton Font | Dafont.com. (n.d.). https://www.dafont.com/hobbiton.font?text=Elf&back=theme
 
 
