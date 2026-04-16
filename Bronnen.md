@@ -22,5 +22,8 @@ Routing. (n.d.). Docs. https://docs.astro.build/en/guides/routing/
 The Lord of the Rings API - The one API. (n.d.). https://the-one-api.dev/
 
 
+W3Schools.com. (n.d.). https://www.w3schools.com/css/css3_variables_javascript.asp
+
+
 15 Free Square Frame transparent PNG images. (n.d.). https://pngmaker.io/tag/Square-Frame
 
