@@ -39,3 +39,7 @@ Ik heb vandaag geprobeerd de movement speed toe te voegen aan de karakters. Het 
 
 # Weeksamenvatting
 Ik heb vanochtend nog even de snelheid gefixt. Nu staat er bij elk karakter een snelheid in Km/H. Tijdens de bespreking heeft Jad laten zien hoe de Geolocation web API werkt. Het zag er redelijk simpel uit, dus ik denk dat ik daar volgende week niet veel problemen mee zal krijgen. Ook wil ik kijken of ik toch nog de characters in een select tag kan doen en die customizen, en met components werken zoals de  maar eerst wil ik de web APIs werkend maken.
+
+
+# 16-04-26
+Ik heb vandaag een tweede pagina gemaakt waar je per karakter andere informatie ziet. Als je op de 'start' knop op die pagina klikt, gaat het karakter met de bestemde snelheid de 'track' afleggen. De duration van de 'track' is voor hen de tijd die ze zouden doen over 100 meter lopen. Ik ben ook begonnen met de GeoLocation API. Deze gaat aan als de wedstrijd begint, en kijkt dan naar de locatie van het apparaat. Ik moet er nog voor zorgen dat deze update als de locatie verandert, en dat je dat ook visueel ziet updaten op je scherm. Maar daar ga ik volgende week aan werken.
