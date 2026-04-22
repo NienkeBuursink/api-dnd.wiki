@@ -19,6 +19,9 @@ Hobbiton Font | Dafont.com. (n.d.). https://www.dafont.com/hobbiton.font?text=El
 Home | D&D 5e SRD API. (n.d.). https://5e-bits.github.io/docs/
 
 
+ParseFloat() - JavaScript | MDN. (2025, July 8). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat
+
+
 Routing. (n.d.). Docs. https://docs.astro.build/en/guides/routing/
 
 
