@@ -43,3 +43,7 @@ Ik heb vanochtend nog even de snelheid gefixt. Nu staat er bij elk karakter een 
 
 # 16-04-26
 Ik heb vandaag een tweede pagina gemaakt waar je per karakter andere informatie ziet. Als je op de 'start' knop op die pagina klikt, gaat het karakter met de bestemde snelheid de 'track' afleggen. De duration van de 'track' is voor hen de tijd die ze zouden doen over 100 meter lopen. Ik ben ook begonnen met de GeoLocation API. Deze gaat aan als de wedstrijd begint, en kijkt dan naar de locatie van het apparaat. Ik moet er nog voor zorgen dat deze update als de locatie verandert, en dat je dat ook visueel ziet updaten op je scherm. Maar daar ga ik volgende week aan werken.
+
+
+# 22-04-26 
+Vandaag hebben we de websites online gekregen met Render. Er waren veel errors en het heeft een hele tijd gekost om het echt online te kunnen zetten. Maar het is gelukt! Ook heb ik eindelijk een .env file met een key toegevoegd. Nu werkt ook de geolocation API! Je kan nu lezen hoeveel afstand de gebruiker heeft afgelegd, morgen wil ik ook een animatie maken zoals dat bij het karakter waartegen de gebruiker raced wordt gedaan.
