@@ -19,9 +19,6 @@ Hobbiton Font | Dafont.com. (n.d.). https://www.dafont.com/hobbiton.font?text=El
 Home | D&D 5e SRD API. (n.d.). https://5e-bits.github.io/docs/
 
 
-Loops and iteration - JavaScript | MDN. (2025, November 3). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
-
-
 Routing. (n.d.). Docs. https://docs.astro.build/en/guides/routing/
 
 
