@@ -46,4 +46,4 @@ Ik heb vandaag een tweede pagina gemaakt waar je per karakter andere informatie 
 
 
 # 22-04-26 
-Vandaag hebben we de websites online gekregen met Render. Er waren veel errors en het heeft een hele tijd gekost om het echt online te kunnen zetten. Maar het is gelukt! Ook heb ik eindelijk een .env file met een key toegevoegd. Nu werkt ook de geolocation API! Je kan nu lezen hoeveel afstand de gebruiker heeft afgelegd, morgen wil ik ook een animatie maken zoals dat bij het karakter waartegen de gebruiker raced wordt gedaan.
+Vandaag hebben we de websites online gekregen met Render. Er waren veel errors en het heeft een hele tijd gekost om het echt online te kunnen zetten. Maar het is gelukt! Ook heb ik eindelijk een .env file met een key toegevoegd. Nu werkt ook de geolocation API! Je kan nu lezen hoeveel afstand de gebruiker heeft afgelegd, morgen wil ik ook een animatie maken zoals dat bij het karakter waartegen de gebruiker raced wordt gedaan. Ook wil ik nog een reset dat als de race afgelopen is, er een soort popup is van wie er heeft gewonnen en dat je weer naar 0 meter gaat.
