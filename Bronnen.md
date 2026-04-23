@@ -1,6 +1,8 @@
 Alvaro Montoro (alvaromontoro@gmail.com). (n.d.). ComiCSS. https://comicss.art/games/14/
 
 
+Element: animationend event - Web APIs | MDN. (2025, November 7). https://developer.mozilla.org/en-US/docs/Web/API/Element/animationend_event
+
 
 API Portal/Deprecation - Wikitech. (n.d.). https://wikitech.wikimedia.org/wiki/API_Portal/Deprecation#Core_API
 
