@@ -14,7 +14,7 @@ Vandaag was de intro van het vak, ik heb meteen al een paar leuke ideeën die ik
 Ik had de check-out met Julius. Ik heb vandaag veel onderzoek gedaan naar de content API's. Ik wil komende week dat de movement speed per ras verandert. En ik wil ook een beetje de geolocation API onderzoeken, om te kijken hoe specifiek de locatie gaat, en of deze kan updaten als de locatie verandert.
 
 
-# Weeksamenvatting
+# Voortgang week 1
 Tijdens de bespreking heb ik wat aanraders gekregen van Jad. Ik ga de volgende dingen gebruiken:
 * GeoLocation API
 * Screen Wake Lock API
@@ -37,7 +37,7 @@ Ik heb vandaag ook veel gedaan aan de styling van de website. Dit vond ik zelf e
 Ik heb vandaag geprobeerd de movement speed toe te voegen aan de karakters. Het is me een beetje gelukt, maar ik heb erg veel last van de hoeveelheid fetches die ik mag doen per 10 minuten van de LOTR API. Ik heb dit eerst proberen op te lossen met een button die handmatig de content fetched, maar dit werkte niet in combinatie met de server side javascript.. Uiteindelijk is het samen met Jad gelukt om in het astro.config.mjs bestand iets toe te voegen. Ook hebben de monsters van de DnD API nog geen movement speed, wat ik ook probeerde te doen. Het was niet een hele productieve dag vandaag helaas. Ik had de checkout met Jacco.
 
 
-# Weeksamenvatting
+# Voortgang week 2
 Ik heb vanochtend nog even de snelheid gefixt. Nu staat er bij elk karakter een snelheid in Km/H. Tijdens de bespreking heeft Jad laten zien hoe de Geolocation web API werkt. Het zag er redelijk simpel uit, dus ik denk dat ik daar volgende week niet veel problemen mee zal krijgen. Ook wil ik kijken of ik toch nog de characters in een select tag kan doen en die customizen, en met components werken zoals de  maar eerst wil ik de web APIs werkend maken.
 
 
@@ -53,3 +53,6 @@ Vandaag hebben we de websites online gekregen met Render. Er waren veel errors e
 Ik heb vandaag de puntjes op de i gezet in de website. Ik heb nu aan het einde van de race een popup met wie er gewonnen heeft, en daarbij een knop waarop je kan klikken om opnieuw te beginnen. Na wat testen liep ik nog tegen een probleem aan: Als je als gebruiker de 100 meter had gehaald, ging het bolletje die je voortgang aangaf, verder dan die 100 meter, waardoor de hele website ging stretchen. Na een if-statement met boolean toe te voegen was dit snel opgelost. Als de race nu gespeeld is, stopt de tracker van de user. 
 <br>
 <img width="300" alt="tracker-problem" src="https://github.com/user-attachments/assets/fdfe24e7-837e-4b66-ad42-202e21301981" />
+
+
+# Voortgang week 3
