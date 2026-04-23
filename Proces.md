@@ -47,3 +47,8 @@ Ik heb vandaag een tweede pagina gemaakt waar je per karakter andere informatie 
 
 # 22-04-26 
 Vandaag hebben we de websites online gekregen met Render. Er waren veel errors en het heeft een hele tijd gekost om het echt online te kunnen zetten. Maar het is gelukt! Ook heb ik eindelijk een .env file met een key toegevoegd. Nu werkt ook de geolocation API! Je kan nu lezen hoeveel afstand de gebruiker heeft afgelegd, morgen wil ik ook een animatie maken zoals dat bij het karakter waartegen de gebruiker raced wordt gedaan (grapje dit is toch vandaag nog gelukt want het was niet heel veel moeite en makkie). Ook wil ik nog een reset dat als de race afgelopen is, er een soort popup is van wie er heeft gewonnen en dat je weer naar 0 meter gaat. Ik had de check-out met Lynn.
+
+
+# 23-04-26
+Ik heb vandaag de puntjes op de i gezet in de website. Ik heb nu aan het einde van de race een popup met wie er gewonnen heeft, en daarbij een knop waarop je kan klikken om opnieuw te beginnen. Na wat testen liep ik nog tegen een probleem aan: Als je als gebruiker de 100 meter had gehaald, ging het bolletje die je voortgang aangaf, verder dan die 100 meter, waardoor de hele website ging stretchen: 
+<img max-width="600" alt="tracker-problem" src="https://github.com/user-attachments/assets/fdfe24e7-837e-4b66-ad42-202e21301981" />
