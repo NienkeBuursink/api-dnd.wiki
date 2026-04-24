@@ -56,3 +56,4 @@ Ik heb vandaag de puntjes op de i gezet in de website. Ik heb nu aan het einde v
 
 
 # Voortgang week 4
+Na het voortgangsgesprek van deze week is er uitgekomen dat ik nog 1 ding moet aanpassen: Ik had eerst de popup voor tijdens het aftellen een div gemaakt. Deze herbruik ik ook weer voor als de popup aan het einde van de race vertelt wie er gewonnen heeft. Dit kan ook met een <dialog> element in 'modal' modus dialog.showModal(). Dat is in ieder geval voor het aftellen, voor het scherm met wie er gewonnen heeft kan ik een popover gebruiken.
