@@ -22,6 +22,9 @@ Hobbiton Font | Dafont.com. (n.d.). https://www.dafont.com/hobbiton.font?text=El
 Home | D&D 5e SRD API. (n.d.). https://5e-bits.github.io/docs/
 
 
+HTMLDialogElement: showModal() method - Web APIs | MDN. (2026, January 26). https://developer.mozilla.org/en-US/docs/Web/API/HTMLDialogElement/showModal
+
+
 ParseFloat() - JavaScript | MDN. (2025, July 8). https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat
 
 
