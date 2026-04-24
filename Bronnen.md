@@ -36,3 +36,6 @@ W3Schools.com. (n.d.). https://www.w3schools.com/css/css3_variables_javascript.a
 
 15 Free Square Frame transparent PNG images. (n.d.). https://pngmaker.io/tag/Square-Frame
 
+
+::backdrop CSS pseudo-element - CSS | MDN. (2026, April 17). https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::backdrop
+
