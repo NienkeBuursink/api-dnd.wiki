@@ -57,3 +57,7 @@ Ik heb vandaag de puntjes op de i gezet in de website. Ik heb nu aan het einde v
 
 # Voortgang week 4
 Na het voortgangsgesprek van deze week is er uitgekomen dat ik nog 1 ding moet aanpassen: Ik had eerst de popup voor tijdens het aftellen een div gemaakt. Deze herbruik ik ook weer voor als de popup aan het einde van de race vertelt wie er gewonnen heeft. Dit kan ook met een <dialog> element in 'modal' modus: dialog.showModal(), maar het zou ook kunnen met een popover, dus ik moet even kijken wat voor mijn project handiger is om te gebruiken.
+
+
+# Eindsprint
+Ik heb uiteindelijk voor de dialog tag gekozen, aangezien deze meer accessible is en dan heb je geen div nodig. Ook is de javascript dan minimaal. Ik had nog een beetje moeite met het omzetten van de styling, maar uiteindelijk kwam ik op de ::backdrop selector, waardoor ik het volle scherm alsnog een soort 'overlay' geef.
