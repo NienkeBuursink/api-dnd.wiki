@@ -61,4 +61,4 @@ Na het voortgangsgesprek van deze week is er uitgekomen dat ik nog 1 ding moet a
 
 # Eindsprint
 Ik heb uiteindelijk voor de dialog tag gekozen, aangezien deze meer accessible is en dan heb je geen div nodig. Ook is de javascript dan minimaal. Ik had nog een beetje moeite met het omzetten van de styling, maar uiteindelijk kwam ik op de ::backdrop selector, waardoor ik het volle scherm alsnog een soort 'overlay' geef. De detailpagina is nu ook responsive.
-Als ik meer tijd had, had ik graag nog een gyroscope functie toegevoegd waarmee ik een paar van de spreuken van de DnD API, zou kunnen gebruiken om met bepaalde bewegingen van de telefoon, het karakter te verhinderen. 
+Als ik meer tijd had, had ik graag nog een gyroscope functie toegevoegd waarmee ik een paar van de spreuken van de DnD API, zou kunnen gebruiken om met bepaalde bewegingen van de telefoon, het karakter te verhinderen. Ook is er nog een kleine bug, dat als de gebruiker niet beweegt, er toch een klein beetje afstand op de teller wordt toegevoegd, ik had dit graag nog willen verbeteren als ik meer tijd had gehad.. 
